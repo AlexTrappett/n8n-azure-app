@@ -28,8 +28,8 @@ module "container_app_n8n" {
     containers = [
       {
         name   = "n8n"
-        memory = "0.5Gi"
-        cpu    = 0.25
+        memory = "1Gi"
+        cpu    = 0.5
         image  = "docker.io/n8nio/n8n:latest"
 
         env = [

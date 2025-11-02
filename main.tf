@@ -1,6 +1,7 @@
 module "naming" {
   source  = "Azure/naming/azurerm"
   version = "0.4.0"
+  prefix = ["n8n"]
 }
 
 resource "azurerm_resource_group" "this" {
